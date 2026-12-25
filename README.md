@@ -76,7 +76,11 @@ The project includes 12 MongoDB Aggregation Pipelines covering the following ana
 
 An interactive dashboard was developed using **MongoDB Atlas Charts** to visualize the main analytical findings.
 
-\<p align="center">   \<img src="./03_Screenshots/dashboard.png" alt="E-Commerce Sales & Customer Intelligence Dashboard" width="950"> \</p>
+<p align="center">
+  <img src="03_Screenshots/dashboard.png"
+       alt="E-Commerce Sales Dashboard"
+       width="950">
+</p>
 
 \<p align="center">   \<a href="[https://charts.mongodb.com/charts-project-0-jvdwfop/dashboards/682cd1b4-3e91-4a75-ab57-37852a934541](https://charts.mongodb.com/charts-project-0-jvdwfop/dashboards/682cd1b4-3e91-4a75-ab57-37852a934541)">     \<strong>🔗 Explore the Interactive Dashboard\</strong>   \</a> \</p>
 
