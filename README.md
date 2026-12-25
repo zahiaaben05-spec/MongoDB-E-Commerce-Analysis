@@ -74,19 +74,11 @@ The project includes 12 MongoDB Aggregation Pipelines covering the following ana
 
 ## 📊 Dashboard Preview
 
-The following screenshot provides an overview of the interactive
-E-Commerce Sales & Customer Intelligence Dashboard developed
-using MongoDB Atlas Charts.
+An interactive dashboard was developed using **MongoDB Atlas Charts** to visualize the main analytical findings.
 
-<p align="center">
-  <img src="./03_Screenshots/dashboard.png"
-       alt="E-Commerce Sales Dashboard"
-       width="900">
-</p>
+\<p align="center">   \<img src="./03_Screenshots/dashboard.png" alt="E-Commerce Sales & Customer Intelligence Dashboard" width="950"> \</p>
 
-🔗 [**Open Interactive Dashboard**](https://charts.mongodb.com/charts-project-0-jvdwfop/dashboards/682cd1b4-3e91-4a75-ab57-37852a934541)
-
-The dashboard is intended to provide a visual overview of sales performance and support the interpretation of the analytical results.
+\<p align="center">   \<a href="[https://charts.mongodb.com/charts-project-0-jvdwfop/dashboards/682cd1b4-3e91-4a75-ab57-37852a934541](https://charts.mongodb.com/charts-project-0-jvdwfop/dashboards/682cd1b4-3e91-4a75-ab57-37852a934541)">     \<strong>🔗 Explore the Interactive Dashboard\</strong>   \</a> \</p>
 
 ## 📈 Key Analytical Findings
 
@@ -112,14 +104,25 @@ MongoDB_E-Commerce_Project/
 ├── 02_Aggregation_Pipelines/
 │   └── 12_Aggregation_Pipelines.js
 │
+├── 03_Screenshots/
+│   └── dashboard.png
+│
 └── README.md
 ```
 
 ## 📄 Project Documentation
 
-The complete project report documents the database structure, methodology, aggregation pipelines, analytical results, interpretations, and visualizations.
+The complete project report provides detailed documentation of:
 
-**Report:** `Rapport_MongoDB_Analyse_Ventes.pdf`
+- NoSQL and MongoDB concepts.
+- Database and collection structure.
+- Dataset exploration and preparation.
+- MongoDB Aggregation Framework.
+- The 12 analytical pipelines.
+- Query results and interpretations.
+- Data visualizations and analytical findings.
+
+📘 [**Read the Complete Project Report (PDF)**](./01_Report/Rapport_MongoDB_Analyse_Ventes.pdf)
 
 ## 🎓 Conclusion
 
@@ -129,10 +132,15 @@ Through the Aggregation Framework, different dimensions of sales performance and
 
 ---
 
+## 👩‍💻 Author
+
+**BENAZIBA ZAHIA**
+
+Master's Student in Statistics, Forecasting and Applied Economics
+**ENSSEA — Algeria**
+
+---
+
 **Project Category:** NoSQL Database | Data Analytics | Business Intelligence
 **Database:** MongoDB Atlas
-**Collection:** sample_supplies.sales
-👩‍💻 **AUTHOR**
-BENAZIBA ZAHIA
-Master's Student in Statistics, Forecasting and Applied Economics
-ENSSEA — Algeria
+**Collection:** `sample_supplies.sales`
