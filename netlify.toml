@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/01_report/Rapport_MongoDB_Analyse_Ventes.pdf"
+  status = 302
